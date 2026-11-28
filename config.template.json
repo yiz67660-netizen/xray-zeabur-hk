@@ -1,0 +1,10 @@
+{
+  "log": {"loglevel": "warning"},
+  "inbounds": [{
+    "port": ${PORT},
+    "protocol": "vless",
+    "settings": {"clients": [{"id": "b87289ce-6e6e-45eb-b39f-a552dea89de3", "flow": ""}], "decryption": "none"},
+    "streamSettings": {"network": "ws", "wsSettings": {"path": "/12b8080f97b1f2c6be97814f0c222fbc"}}
+  }],
+  "outbounds": [{"protocol": "freedom"}]
+}
